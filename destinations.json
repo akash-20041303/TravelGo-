@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "name": "Manali",
+    "location": "Himachal Pradesh, India",
+    "category": "Mountain",
+    "price": 15000,
+    "duration": "5 Days / 4 Nights",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23",
+    "description": "Manali is a beautiful hill station famous for snow-covered mountains, scenic valleys and adventure activities.",
+    "attractions": [
+      "Solang Valley",
+      "Rohtang Pass",
+      "Hadimba Temple",
+      "Mall Road"
+    ],
+    "bestTime": "October to February",
+    "estimatedBudget": "₹15,000 - ₹20,000 per person",
+    "travelInfo": "Nearest airport is Bhuntar Airport. Buses and taxis are available from Delhi and Chandigarh."
+  },
+  {
+    "id": 2,
+    "name": "Goa",
+    "location": "Goa, India",
+    "category": "Beach",
+    "price": 12000,
+    "duration": "4 Days / 3 Nights",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+    "description": "Goa is famous for beautiful beaches, nightlife, Portuguese architecture and delicious seafood.",
+    "attractions": [
+      "Baga Beach",
+      "Calangute Beach",
+      "Fort Aguada",
+      "Dudhsagar Falls"
+    ],
+    "bestTime": "November to February",
+    "estimatedBudget": "₹12,000 - ₹18,000 per person",
+    "travelInfo": "Goa has an international airport at Mopa and another airport at Dabolim. Trains and buses are also available."
+  },
+  {
+    "id": 3,
+    "name": "Jaipur",
+    "location": "Rajasthan, India",
+    "category": "Historical",
+    "price": 10000,
+    "duration": "3 Days / 2 Nights",
+    "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a",
+    "description": "Jaipur is known as the Pink City and is famous for royal palaces, forts and traditional Rajasthani culture.",
+    "attractions": [
+      "Hawa Mahal",
+      "Amber Fort",
+      "City Palace",
+      "Jal Mahal"
+    ],
+    "bestTime": "October to March",
+    "estimatedBudget": "₹10,000 - ₹15,000 per person",
+    "travelInfo": "Jaipur is well connected by air, railway and road transport."
+  },
+  {
+    "id": 4,
+    "name": "Kerala",
+    "location": "Kerala, India",
+    "category": "Nature",
+    "price": 18000,
+    "duration": "6 Days / 5 Nights",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+    "description": "Kerala is famous for beautiful backwaters, green landscapes, tea gardens and peaceful beaches.",
+    "attractions": [
+      "Munnar",
+      "Alleppey",
+      "Kovalam Beach",
+      "Thekkady"
+    ],
+    "bestTime": "September to March",
+    "estimatedBudget": "₹18,000 - ₹25,000 per person",
+    "travelInfo": "Kochi International Airport and railway stations provide convenient transport facilities."
+  },
+  {
+    "id": 5,
+    "name": "Ladakh",
+    "location": "Jammu and Kashmir Region, India",
+    "category": "Adventure",
+    "price": 25000,
+    "duration": "7 Days / 6 Nights",
+    "image": "https://bespokeindiatravel.co.uk/wp-content/uploads/2018/01/Wild-Laddakh.jpg",
+    "description": "Ladakh offers breathtaking mountain landscapes, high-altitude lakes and exciting road trips.",
+    "attractions": [
+      "Pangong Lake",
+      "Nubra Valley",
+      "Magnetic Hill",
+      "Shanti Stupa"
+    ],
+    "bestTime": "May to September",
+    "estimatedBudget": "₹25,000 - ₹35,000 per person",
+    "travelInfo": "Leh Airport connects Ladakh with major cities. Road access is available seasonally from Manali and Srinagar."
+  },
+  {
+    "id": 6,
+    "name": "Mumbai",
+    "location": "Maharashtra, India",
+    "category": "City",
+    "price": 8000,
+    "duration": "3 Days / 2 Nights",
+    "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f",
+    "description": "Mumbai is India's financial capital, known for Bollywood, historical landmarks and vibrant city life.",
+    "attractions": [
+      "Gateway of India",
+      "Marine Drive",
+      "Elephanta Caves",
+      "Juhu Beach"
+    ],
+    "bestTime": "November to February",
+    "estimatedBudget": "₹8,000 - ₹12,000 per person",
+    "travelInfo": "Mumbai is connected through Chhatrapati Shivaji Maharaj International Airport and major railway stations."
+  }
+]
